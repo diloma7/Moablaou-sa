@@ -1,0 +1,261 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "contact": "Contact",
+    "distributorCta": "Become Distributor"
+  },
+  "footer": {
+    "description": "Trusted supplier of poultry products for retailers, distributors, and agricultural partners.",
+    "quickLinks": "Quick links",
+    "contact": "Contact",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "copyright": "All rights reserved.",
+    "followUs": "Follow Us",
+    "links": {
+      "about": "About",
+      "products": "Products",
+      "contact": "Contact"
+    }
+  },
+  "language": {
+    "select": "Change language",
+    "switchTo": "Switch to",
+    "english": "English",
+    "french": "French"
+  },
+  "hero": {
+    "badge": "Poultry Supply For Modern Buyers",
+    "title": "Poultry farming with the discipline of an industrial supply partner.",
+    "description": "Moablaou combines flock care, engineering oversight, logistics readiness, and market coordination to deliver poultry products buyers can plan around.",
+    "exploreBusiness": "Explore the business",
+    "viewPartners": "View partner network"
+  },
+  "stats": {
+    "items": [
+      {
+        "label": "Hens",
+        "value": "240,000+"
+      },
+      {
+        "label": "Eggs/Day",
+        "value": "200,000"
+      },
+      {
+        "label": "Resellers",
+        "value": "1500+"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Moablaou - predictable poultry supply for commercial partners.",
+    "description": "We deliver scheduled, quality-controlled poultry at scale, pairing veterinary oversight and engineering discipline with clear commercial communication.",
+    "operationalTimeline": "Operational Timeline",
+    "contactTeamTitle": "Contact Commercial Team",
+    "contactTeamDescription": "Discuss volumes, scheduling, and a trial dispatch plan.",
+    "contactTeamCta": "Contact our commercial team",
+    "cards": [
+      {
+        "title": "What We Do",
+        "description": "We raise poultry for institutional buyers who need more than product volume. They need timing, visibility, and assurance that every stage of production is governed by process."
+      },
+      {
+        "title": "How We Operate",
+        "description": "The farm runs as a coordinated chain between husbandry teams, engineers, quality supervisors, logistics planners, and account managers so operational reliability is built into delivery."
+      },
+      {
+        "title": "Our Vision",
+        "description": "Clients stay because supply conversations are practical and data-backed. Problems are surfaced early, not after the truck is already late."
+      },
+      {
+        "title": "Our Values",
+        "description": "We value animal care, transparent communication, dependable scheduling, and production decisions that support long-term commercial trust."
+      },
+      {
+        "title": "Why Buyers Stay",
+        "description": "Commercial partners get stable planning, consistent product quality, and a team that communicates clearly before, during, and after dispatch."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1987 - 1998",
+        "title": "Creation",
+        "description": "Started with 500 laying hens and expanded to around 42,000 chickens through early investments and farm development."
+      },
+      {
+        "year": "1999 - 2003",
+        "title": "Decline",
+        "description": "Operations faced a decline with increased mortality, prompting strategic reassessment."
+      },
+      {
+        "year": "2003 - 2005",
+        "title": "Recovery & Investment",
+        "description": "New investments and operational reforms restored flock health and productivity; growth reached approximately 27,500 hens."
+      },
+      {
+        "year": "2005 - 2020",
+        "title": "Sustained Growth",
+        "description": "Continuous scaling, process improvements, and capacity-building moved the farm toward industrial-scale production."
+      },
+      {
+        "year": "2020 - 2025",
+        "title": "Operational Maturity",
+        "description": "Capacity exceeds 240,000 laying hens plus around 60,000 pullets. Daily production stabilizes around 180,000 to 210,000 eggs in climate-controlled houses."
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "Partners",
+    "title": "Our Partner Network",
+    "description": "Operational, financial, and supply partners help Moablaou keep production and delivery dependable.",
+    "marqueeLabel": "Partner logos scrolling horizontally",
+    "imageAlt": "Partner logo"
+  },
+  "testimonials": {
+    "eyebrow": "Client Testimony",
+    "title": "What Our Partners Say",
+    "description": "Commercial buyers value predictable supply, clear updates, and dependable product quality.",
+    "items": [
+      {
+        "quote": "Moablaou gives us the one thing procurement teams value most: predictability. We rarely need to chase status updates.",
+        "name": "Daniel K.",
+        "role": "Head of Procurement",
+        "company": "MetroFoods Retail",
+        "image": "/calibrating.jpg"
+      },
+      {
+        "quote": "Their quality consistency improved our planning accuracy across multiple branches. The communication is disciplined and practical.",
+        "name": "Ruth N.",
+        "role": "Supply Chain Director",
+        "company": "Harvest Table Group",
+        "image": "/centre-controle.jpg"
+      },
+      {
+        "quote": "They operate like a serious production partner, not just a farm. That difference shows in every order cycle.",
+        "name": "Ahmed S.",
+        "role": "Operations Manager",
+        "company": "PrimeCut Processors",
+        "image": "/chicks.jpg"
+      }
+    ]
+  },
+  "products": {
+    "title": "Product Catalog",
+    "description": "Explore our full range of poultry products designed for distributors, retailers, and agricultural partners.",
+    "subtitle": "Organized by product type for easy navigation and business-specific needs.",
+    "browseCategories": "Browse Categories",
+    "contactUs": "Contact Us",
+    "atAGlance": "At a glance",
+    "productCategories": "Product Categories",
+    "retailBulk": "Retail & Bulk Supply Ready",
+    "distributionFocus": "Distribution & Agriculture Focused",
+    "features": [
+      "Bulk-ready supply chain",
+      "Retail & distributor friendly",
+      "Consistent quality standards",
+      "Scalable for large operations"
+    ],
+    "categoriesTitle": "Categories",
+    "available": "available",
+    "exploreCategory": "Explore category",
+    "needHelpTitle": "Need help choosing the right product?",
+    "needHelpDescription": "Our team can guide you based on your business needs, volume, and distribution goals.",
+    "talkToUs": "Talk to Us"
+  },
+  "categoryPage": {
+    "designedFor": "Designed for {tags} use cases.",
+    "browseProducts": "Browse Products",
+    "talkToSales": "Talk to Sales",
+    "categoryOverview": "Category Overview",
+    "productsCount": "{count} Products",
+    "bulkRetailReady": "Bulk & Retail Ready",
+    "features": [
+      "Consistent quality control",
+      "Optimized for distribution",
+      "Flexible packaging options",
+      "Scalable supply capacity"
+    ],
+    "availableProducts": "Available Products",
+    "items": "items",
+    "viewDetails": "View details",
+    "notSureTitle": "Not sure which product fits your needs?",
+    "notSureDescription": "Our team can help you choose based on your volume, distribution model, and business requirements.",
+    "expertGuidance": "Get Expert Guidance"
+  },
+  "productPage": {
+    "badge": "Bulk-ready - Consistent quality - Fast distribution",
+    "requestQuote": "Request Quote",
+    "detailsTitle": "Product Details",
+    "detailsDescription": "This product is designed for distributors, retailers, and agricultural partners requiring reliable supply, consistent quality, and scalable delivery.",
+    "trustTitle": "Reliable supply. Consistent quality.",
+    "trustDescription": "Trusted by distributors and partners across the region."
+  },
+  "productSpecs": {
+    "title": "Product Specifications"
+  },
+  "quoteForm": {
+    "title": "Request a Quote",
+    "namePlaceholder": "Your Name",
+    "companyPlaceholder": "Company Name",
+    "emailPlaceholder": "Email",
+    "quantityPlaceholder": "Required Quantity",
+    "messagePlaceholder": "Additional details",
+    "sending": "Sending...",
+    "submit": "Submit Request",
+    "success": "Quote request sent!",
+    "error": "Error sending quote"
+  },
+  "catalogData": {
+    "categories": {
+      "eggs": {
+        "name": "Egg Products",
+        "description": "Fresh, graded eggs for retail and bulk distribution.",
+        "tags": ["Retail", "Bulk Supply", "High Quality"]
+      },
+      "feed": {
+        "name": "Poultry Feed",
+        "description": "Balanced nutrition for optimal poultry production.",
+        "tags": ["High Protein", "Growth", "Efficiency"]
+      },
+      "fertilizer": {
+        "name": "Organic Fertilizer",
+        "description": "Natural manure for sustainable agriculture.",
+        "tags": ["Organic", "Soil Health", "Eco-friendly"]
+      }
+    },
+    "products": {
+      "large-eggs": {
+        "name": "Large Grade A Eggs",
+        "description": "High-quality fresh eggs for bulk supply.",
+        "specs": {
+          "Size": "Large",
+          "Packaging": "Tray of 30",
+          "Shelf Life": "21 days",
+          "Storage": "Keep refrigerated"
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Have questions about product availability, pricing, or distribution? We are here to help.",
+    "commercialTeam": "Commercial Team",
+    "commercialDescription": "Share your expected volume, delivery schedule, and product needs so we can prepare the right supply conversation.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "formTitle": "Send a Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Tell us what you need",
+    "submit": "Send Message"
+  },
+  "cta": {
+    "title": "Partner with a trusted supplier",
+    "description": "Reliable sourcing, consistent quality, and B2B logistics support.",
+    "requestPricing": "Request Pricing",
+    "becomeDistributor": "Become Distributor"
+  }
+}

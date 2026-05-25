@@ -1,0 +1,261 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "products": "Produits",
+    "contact": "Contact",
+    "distributorCta": "Devenir distributeur"
+  },
+  "footer": {
+    "description": "Fournisseur fiable de produits avicoles pour détaillants, distributeurs et partenaires agricoles.",
+    "quickLinks": "Liens rapides",
+    "contact": "Contact",
+    "emailLabel": "Email",
+    "phoneLabel": "Téléphone",
+    "copyright": "Tous droits réservés.",
+    "followUs": "Suivez-nous",
+    "links": {
+      "about": "À propos",
+      "products": "Produits",
+      "contact": "Contact"
+    }
+  },
+  "language": {
+    "select": "Changer la langue",
+    "switchTo": "Passer à",
+    "english": "Anglais",
+    "french": "Français"
+  },
+  "hero": {
+    "badge": "Approvisionnement avicole pour acheteurs modernes",
+    "title": "Un élevage avicole avec la rigueur d'un partenaire industriel.",
+    "description": "Moablaou associe soin des volailles, suivi technique, préparation logistique et coordination commerciale pour livrer des produits avicoles que les acheteurs peuvent planifier.",
+    "exploreBusiness": "Découvrir l'entreprise",
+    "viewPartners": "Voir le réseau de partenaires"
+  },
+  "stats": {
+    "items": [
+      {
+        "label": "Poules",
+        "value": "240 000+"
+      },
+      {
+        "label": "Oeufs/jour",
+        "value": "200 000"
+      },
+      {
+        "label": "Revendeurs",
+        "value": "1500+"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Moablaou - un approvisionnement avicole prévisible pour les partenaires commerciaux.",
+    "description": "Nous livrons à grande échelle des produits avicoles planifiés et contrôlés, en associant suivi vétérinaire, rigueur technique et communication commerciale claire.",
+    "operationalTimeline": "Chronologie opérationnelle",
+    "contactTeamTitle": "Contacter l'équipe commerciale",
+    "contactTeamDescription": "Discutons des volumes, du planning et d'un premier plan de livraison.",
+    "contactTeamCta": "Contacter notre équipe commerciale",
+    "cards": [
+      {
+        "title": "Ce que nous faisons",
+        "description": "Nous élevons des volailles pour des acheteurs institutionnels qui ont besoin de plus qu'un volume de produits. Ils recherchent des délais, de la visibilité et l'assurance que chaque étape de production est encadrée."
+      },
+      {
+        "title": "Notre fonctionnement",
+        "description": "La ferme fonctionne comme une chaîne coordonnée entre les équipes d'élevage, les ingénieurs, les responsables qualité, la logistique et les chargés de compte afin d'intégrer la fiabilité dans chaque livraison."
+      },
+      {
+        "title": "Notre vision",
+        "description": "Les clients restent parce que les échanges sur l'approvisionnement sont pratiques et fondés sur des données. Les problèmes sont signalés tôt, pas lorsque le camion est déjà en retard."
+      },
+      {
+        "title": "Nos valeurs",
+        "description": "Nous valorisons le soin animal, la communication transparente, la planification fiable et les décisions de production qui renforcent la confiance commerciale à long terme."
+      },
+      {
+        "title": "Pourquoi les acheteurs restent",
+        "description": "Les partenaires commerciaux bénéficient d'une planification stable, d'une qualité régulière et d'une équipe qui communique clairement avant, pendant et après l'expédition."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1987 - 1998",
+        "title": "Création",
+        "description": "Démarrage avec 500 poules pondeuses, puis expansion vers environ 42 000 poulets grâce aux premiers investissements et au développement de la ferme."
+      },
+      {
+        "year": "1999 - 2003",
+        "title": "Déclin",
+        "description": "Les opérations ont connu une baisse liée à une mortalité accrue, entraînant une réévaluation stratégique."
+      },
+      {
+        "year": "2003 - 2005",
+        "title": "Relance et investissement",
+        "description": "De nouveaux investissements et des réformes opérationnelles ont rétabli la santé du cheptel et la productivité, avec une croissance jusqu'à environ 27 500 poules."
+      },
+      {
+        "year": "2005 - 2020",
+        "title": "Croissance soutenue",
+        "description": "La montée en capacité, l'amélioration des processus et le renforcement des moyens ont orienté la ferme vers une production à échelle industrielle."
+      },
+      {
+        "year": "2020 - 2025",
+        "title": "Maturité opérationnelle",
+        "description": "La capacité dépasse 240 000 poules pondeuses, plus environ 60 000 poulettes. La production quotidienne se stabilise autour de 180 000 à 210 000 oeufs dans des bâtiments climatisés."
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "Partenaires",
+    "title": "Notre réseau de partenaires",
+    "description": "Des partenaires opérationnels, financiers et logistiques aident Moablaou à maintenir une production et des livraisons fiables.",
+    "marqueeLabel": "Logos des partenaires défilant horizontalement",
+    "imageAlt": "Logo partenaire"
+  },
+  "testimonials": {
+    "eyebrow": "Témoignage client",
+    "title": "Ce que disent nos partenaires",
+    "description": "Les acheteurs professionnels apprécient un approvisionnement prévisible, des informations claires et une qualité constante.",
+    "items": [
+      {
+        "quote": "Moablaou nous apporte ce que les équipes d'achat apprécient le plus : la prévisibilité. Nous avons rarement besoin de demander des nouvelles.",
+        "name": "Daniel K.",
+        "role": "Responsable achats",
+        "company": "MetroFoods Retail",
+        "image": "/calibrating.jpg"
+      },
+      {
+        "quote": "La régularité de leur qualité a amélioré notre planification sur plusieurs agences. La communication est disciplinée et pratique.",
+        "name": "Ruth N.",
+        "role": "Directrice supply chain",
+        "company": "Harvest Table Group",
+        "image": "/centre-controle.jpg"
+      },
+      {
+        "quote": "Ils travaillent comme un véritable partenaire de production, pas seulement comme une ferme. Cette différence se voit dans chaque cycle de commande.",
+        "name": "Ahmed S.",
+        "role": "Responsable opérations",
+        "company": "PrimeCut Processors",
+        "image": "/chicks.jpg"
+      }
+    ]
+  },
+  "products": {
+    "title": "Catalogue produits",
+    "description": "Découvrez notre gamme complète de produits avicoles conçus pour les distributeurs, détaillants et partenaires agricoles.",
+    "subtitle": "Une organisation par type de produit pour faciliter la navigation et répondre aux besoins professionnels.",
+    "browseCategories": "Parcourir les catégories",
+    "contactUs": "Nous contacter",
+    "atAGlance": "En bref",
+    "productCategories": "Catégories de produits",
+    "retailBulk": "Prêt pour détail et gros volumes",
+    "distributionFocus": "Orienté distribution et agriculture",
+    "features": [
+      "Chaîne d'approvisionnement adaptée aux volumes",
+      "Compatible détail et distribution",
+      "Standards qualité constants",
+      "Capacité évolutive pour grandes opérations"
+    ],
+    "categoriesTitle": "Catégories",
+    "available": "disponibles",
+    "exploreCategory": "Explorer la catégorie",
+    "needHelpTitle": "Besoin d'aide pour choisir le bon produit ?",
+    "needHelpDescription": "Notre équipe peut vous orienter selon vos besoins, vos volumes et vos objectifs de distribution.",
+    "talkToUs": "Parlez-nous"
+  },
+  "categoryPage": {
+    "designedFor": "Conçu pour les usages suivants : {tags}.",
+    "browseProducts": "Parcourir les produits",
+    "talkToSales": "Parler aux ventes",
+    "categoryOverview": "Aperçu de la catégorie",
+    "productsCount": "{count} produits",
+    "bulkRetailReady": "Prêt pour gros volumes et détail",
+    "features": [
+      "Contrôle qualité constant",
+      "Optimisé pour la distribution",
+      "Options de conditionnement flexibles",
+      "Capacité d'approvisionnement évolutive"
+    ],
+    "availableProducts": "Produits disponibles",
+    "items": "articles",
+    "viewDetails": "Voir les détails",
+    "notSureTitle": "Vous ne savez pas quel produit convient ?",
+    "notSureDescription": "Notre équipe peut vous aider à choisir selon vos volumes, votre modèle de distribution et vos besoins professionnels.",
+    "expertGuidance": "Obtenir un conseil"
+  },
+  "productPage": {
+    "badge": "Adapté aux volumes - Qualité constante - Distribution rapide",
+    "requestQuote": "Demander un devis",
+    "detailsTitle": "Détails du produit",
+    "detailsDescription": "Ce produit est conçu pour les distributeurs, détaillants et partenaires agricoles qui recherchent un approvisionnement fiable, une qualité constante et une livraison évolutive.",
+    "trustTitle": "Approvisionnement fiable. Qualité constante.",
+    "trustDescription": "Approuvé par les distributeurs et partenaires de la région."
+  },
+  "productSpecs": {
+    "title": "Caractéristiques du produit"
+  },
+  "quoteForm": {
+    "title": "Demander un devis",
+    "namePlaceholder": "Votre nom",
+    "companyPlaceholder": "Nom de l'entreprise",
+    "emailPlaceholder": "Email",
+    "quantityPlaceholder": "Quantité souhaitée",
+    "messagePlaceholder": "Informations complémentaires",
+    "sending": "Envoi...",
+    "submit": "Envoyer la demande",
+    "success": "Demande de devis envoyée !",
+    "error": "Erreur lors de l'envoi du devis"
+  },
+  "catalogData": {
+    "categories": {
+      "eggs": {
+        "name": "Produits à base d'oeufs",
+        "description": "Oeufs frais et calibrés pour la vente au détail et la distribution en gros.",
+        "tags": ["Détail", "Gros volumes", "Haute qualité"]
+      },
+      "feed": {
+        "name": "Aliments pour volailles",
+        "description": "Nutrition équilibrée pour une production avicole optimale.",
+        "tags": ["Riche en protéines", "Croissance", "Efficacité"]
+      },
+      "fertilizer": {
+        "name": "Engrais organique",
+        "description": "Fumier naturel pour une agriculture durable.",
+        "tags": ["Organique", "Santé des sols", "Écoresponsable"]
+      }
+    },
+    "products": {
+      "large-eggs": {
+        "name": "Gros oeufs catégorie A",
+        "description": "Oeufs frais de haute qualité pour l'approvisionnement en gros.",
+        "specs": {
+          "Calibre": "Gros",
+          "Conditionnement": "Plateau de 30",
+          "Durée de conservation": "21 jours",
+          "Stockage": "Conserver au frais"
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Nous contacter",
+    "description": "Vous avez des questions sur la disponibilité, les prix ou la distribution ? Nous sommes là pour vous aider.",
+    "commercialTeam": "Équipe commerciale",
+    "commercialDescription": "Partagez vos volumes prévus, votre calendrier de livraison et vos besoins produits afin que nous préparions le bon échange commercial.",
+    "emailLabel": "Email",
+    "phoneLabel": "Téléphone",
+    "formTitle": "Envoyer un message",
+    "namePlaceholder": "Votre nom",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Expliquez votre besoin",
+    "submit": "Envoyer le message"
+  },
+  "cta": {
+    "title": "Collaborez avec un fournisseur fiable",
+    "description": "Approvisionnement fiable, qualité constante et support logistique B2B.",
+    "requestPricing": "Demander les prix",
+    "becomeDistributor": "Devenir distributeur"
+  }
+}
